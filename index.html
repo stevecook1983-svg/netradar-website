@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NetRadar Hockey Tracker — Real-Time Minor Hockey Stats &amp; Heatmaps</title>
+  <meta name="description" content="Real-time minor hockey shot tracking, live synced stats, visual heatmaps, and goalie analytics for coaches, parents, and players. Available on iOS and Android.">
+  <meta name="theme-color" content="#091727">
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="NetRadar Hockey Tracker Home">
+        <img class="brand-icon" src="assets/logo.jpg" alt="NetRadar Hockey Tracker logo">
+        <span class="brand-text">
+          <span class="brand-name">NET RADAR</span>
+          <span class="brand-sub">HOCKEY TRACKER</span>
+        </span>
+      </a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu">
+      <label class="nav-hamburger" for="nav-toggle" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="#screenshots">Screenshots</a>
+        <a class="nav-link" href="privacy.html">Privacy Policy</a>
+        <a class="nav-cta" href="#download">Get the App</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-logo-wrap">
+            <img class="hero-logo" src="assets/logo.jpg" alt="NetRadar Hockey Tracker">
+          </div>
+          <h1 class="hero-title">Master the Game.<br>Track with Precision.</h1>
+          <p class="hero-subtitle">Real-time minor hockey shot tracking, live synced stats, visual heatmaps, and goalie analytics—built for coaches, parents, and players.</p>
+
+          <div class="store-badges">
+            <a class="store-btn" href="https://apps.apple.com/us/app/netradar-hockey-tracker/id6829485675" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
+              </svg>
+              <span class="store-btn-copy">
+                <span class="store-btn-small">Download on the</span>
+                <span class="store-btn-big">App Store</span>
+              </span>
+            </a>
+
+            <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.netradar.minorhockeytracker" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#00D2FF" d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1z"/>
+                <path fill="#00F076" d="M16 15.6l-3.1-3.1v-.2L16 9.2l.1.1 3.6 2c1 .6 1 1.6 0 2.2l-3.6 2-.1.1z"/>
+                <path fill="#FFD500" d="M16.1 15.5L12.9 12.3 3.6 21.6c.3.4.9.4 1.6 0l10.9-6.1z"/>
+                <path fill="#FF3A44" d="M16.1 9.3L5.2 3.2c-.7-.4-1.3-.3-1.6 0l9.3 9.3 3.2-3.2z"/>
+              </svg>
+              <span class="store-btn-copy">
+                <span class="store-btn-small">GET IT ON</span>
+                <span class="store-btn-big">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-phones" aria-label="App preview screenshots">
+          <div class="phone-frame hero-phone-left">
+            <img src="assets/screen-1.jpg" alt="NetRadar live bench tracking interface">
+          </div>
+          <div class="phone-frame hero-phone-right">
+            <img src="assets/screen-4.jpg" alt="NetRadar precise net and rink shot mapping interface">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <h2>Built for Rinkside Speed</h2>
+          <p>Log every shot, save, and goal in real time—without missing a shift.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="4"/>
+                <line x1="12" y1="3" x2="12" y2="7"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3>Precise Shot Mapping</h3>
+            <p>Tap exact shot origins on the rink and net locations—plus Rapid Fire for quick rebound sequences.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
+                <path d="M1.42 9a16 16 0 0 1 21.16 0"/>
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
+                <circle cx="12" cy="20" r="1"/>
+              </svg>
+            </div>
+            <h3>Live Sync &amp; Sharing</h3>
+            <p>Share invite links so family, coaches, and teammates can follow synced stats and play-by-play updates live.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/>
+                <rect x="7" y="12" width="3" height="6"/>
+                <rect x="12" y="8" width="3" height="10"/>
+                <rect x="17" y="5" width="3" height="13"/>
+              </svg>
+            </div>
+            <h3>Heatmaps &amp; Goalie Insights</h3>
+            <p>Generate visual net and rink heatmaps, breakdown metrics, and shareable game report cards after the final buzzer.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>Local-First &amp; Offline Ready</h3>
+            <p>Keep tracking in cold arenas with spotty cell service—your stats stay on your device and sync when you choose.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- App Screenshots Section -->
+    <section class="screenshots-section" id="screenshots">
+      <div class="container">
+        <div class="section-header">
+          <h2>App Screenshots</h2>
+          <p>Designed for coaches, parents, and players. Tap any screen to view full size.</p>
+        </div>
+
+        <div class="shot-grid">
+          <figure class="shot-card">
+            <a class="shot-link" href="assets/screen-1.jpg" target="_blank" rel="noopener">
+              <div class="phone-frame">
+                <img src="assets/screen-1.jpg" alt="Live game tracking and real-time spectator view" loading="lazy">
+              </div>
+            </a>
+            <figcaption>
+              Live Tracking
+              <span class="shot-note">Bench &amp; live follow-along</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a class="shot-link" href="assets/screen-2.jpg" target="_blank" rel="noopener">
+              <div class="phone-frame">
+                <img src="assets/screen-2.jpg" alt="Goalie breakdown analytics and performance insights" loading="lazy">
+              </div>
+            </a>
+            <figcaption>
+              Goalie Insights
+              <span class="shot-note">Stats &amp; key takeaways</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a class="shot-link" href="assets/screen-3.jpg" target="_blank" rel="noopener">
+              <div class="phone-frame">
+                <img src="assets/screen-3.jpg" alt="Team shot distribution heatmaps" loading="lazy">
+              </div>
+            </a>
+            <figcaption>
+              Team Heatmaps
+              <span class="shot-note">Shareable visual reports</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <a class="shot-link" href="assets/screen-4.jpg" target="_blank" rel="noopener">
+              <div class="phone-frame">
+                <img src="assets/screen-4.jpg" alt="Rapid Fire rebound tracking and precise net mapping" loading="lazy">
+              </div>
+            </a>
+            <figcaption>
+              Shot Mapping
+              <span class="shot-note">Rapid Fire &amp; zone entry</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Download CTA -->
+    <section class="cta-section" id="download">
+      <div class="container">
+        <div class="cta-card">
+          <div>
+            <h2>Ready to hit the ice?</h2>
+            <p>Download NetRadar Hockey Tracker today on iOS and Android.</p>
+          </div>
+
+          <div class="store-badges">
+            <a class="store-btn" href="https://apps.apple.com/us/app/netradar-hockey-tracker/id6829485675" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
+              </svg>
+              <span class="store-btn-copy">
+                <span class="store-btn-small">Download on the</span>
+                <span class="store-btn-big">App Store</span>
+              </span>
+            </a>
+
+            <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.netradar.minorhockeytracker" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#00D2FF" d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1z"/>
+                <path fill="#00F076" d="M16 15.6l-3.1-3.1v-.2L16 9.2l.1.1 3.6 2c1 .6 1 1.6 0 2.2l-3.6 2-.1.1z"/>
+                <path fill="#FFD500" d="M16.1 15.5L12.9 12.3 3.6 21.6c.3.4.9.4 1.6 0l10.9-6.1z"/>
+                <path fill="#FF3A44" d="M16.1 9.3L5.2 3.2c-.7-.4-1.3-.3-1.6 0l9.3 9.3 3.2-3.2z"/>
+              </svg>
+              <span class="store-btn-copy">
+                <span class="store-btn-small">GET IT ON</span>
+                <span class="store-btn-big">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.jpg" alt="NetRadar icon">
+        <span>&copy; 2026 NetRadar Hockey Tracker</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html#section-9">Account Deletion</a>
+        <a href="mailto:netradar.support@gmail.com">Support</a>
+      </div>
+
+      <div class="footer-actions">
+        <a class="store-btn compact" href="https://apps.apple.com/us/app/netradar-hockey-tracker/id6829485675" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
+          </svg>
+          <span class="store-btn-copy">
+            <span class="store-btn-small">Download on</span>
+            <span class="store-btn-big">App Store</span>
+          </span>
+        </a>
+
+        <a class="store-btn compact" href="https://play.google.com/store/apps/details?id=com.netradar.minorhockeytracker" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#00D2FF" d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1z"/>
+            <path fill="#00F076" d="M16 15.6l-3.1-3.1v-.2L16 9.2l.1.1 3.6 2c1 .6 1 1.6 0 2.2l-3.6 2-.1.1z"/>
+            <path fill="#FFD500" d="M16.1 15.5L12.9 12.3 3.6 21.6c.3.4.9.4 1.6 0l10.9-6.1z"/>
+            <path fill="#FF3A44" d="M16.1 9.3L5.2 3.2c-.7-.4-1.3-.3-1.6 0l9.3 9.3 3.2-3.2z"/>
+          </svg>
+          <span class="store-btn-copy">
+            <span class="store-btn-small">GET IT ON</span>
+            <span class="store-btn-big">Google Play</span>
+          </span>
+        </a>
+
+        <a class="social-icon-btn" href="https://www.youtube.com/channel/UCMGcQJ_bk1pHgdqPm8jPSqg" target="_blank" rel="noopener noreferrer" aria-label="NetRadar Hockey Tracker on YouTube" title="YouTube Channel">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
