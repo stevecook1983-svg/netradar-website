@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — NetRadar Hockey Tracker</title>
+  <meta name="description" content="Privacy Policy and account deletion instructions for the NetRadar: Minor Hockey Tracker mobile application.">
+  <meta name="theme-color" content="#091727">
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="NetRadar Hockey Tracker Home">
+        <img class="brand-icon" src="assets/logo.jpg" alt="NetRadar Hockey Tracker logo">
+        <span class="brand-text">
+          <span class="brand-name">NET RADAR</span>
+          <span class="brand-sub">HOCKEY TRACKER</span>
+        </span>
+      </a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu">
+      <label class="nav-hamburger" for="nav-toggle" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-link" href="index.html#features">Features</a>
+        <a class="nav-link" href="index.html#screenshots">Screenshots</a>
+        <a class="nav-link active" href="privacy.html">Privacy Policy</a>
+        <a class="nav-cta" href="index.html#download">Get the App</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="privacy-banner">
+    <div class="container privacy-banner-inner">
+      <a class="back-link" href="index.html">&larr; Back to Home</a>
+      <h1>Privacy Policy for NetRadar Hockey Tracker</h1>
+      <p class="privacy-meta">Last Updated: October 31, 2026</p>
+    </div>
+  </section>
+
+  <!-- Document Content -->
+  <main class="privacy-main">
+    <div class="container">
+      <div class="privacy-layout">
+
+        <aside class="privacy-toc" aria-label="Table of contents">
+          <h2>On This Page</h2>
+          <ul>
+            <li><a href="#deletion-notice">Account &amp; Data Deletion Notice</a></li>
+            <li><a href="#section-1">1. Data Collection and Use</a></li>
+            <li><a href="#section-2">2. App Permissions</a></li>
+            <li><a href="#section-3">3. Data Storage, Retention &amp; Control</a></li>
+            <li><a href="#section-4">4. Third-Party Service Providers</a></li>
+            <li><a href="#section-5">5. Security</a></li>
+            <li><a href="#section-6">6. Children's Privacy</a></li>
+            <li><a href="#section-7">7. Changes to This Privacy Policy</a></li>
+            <li><a href="#section-8">8. Contact Us</a></li>
+            <li><a href="#section-9">9. How to Delete Your Account &amp; Data</a></li>
+          </ul>
+        </aside>
+
+        <article class="doc-content">
+          <div class="notice-box" id="deletion-notice">
+            <strong>ACCOUNT &amp; DATA DELETION NOTICE:</strong> To learn how to delete your account and personal data, please scroll down to <a href="#section-9">Section 9: How to Delete Your Account and Data</a> at the bottom of this policy (or see <a href="#section-3">Section 3</a>).
+          </div>
+
+          <p>NetRadar ("we," "our," or "us") operates the NetRadar: Minor Hockey Tracker mobile application (the "App"). This Privacy Policy informs you of our policies regarding the collection, use, and disclosure of personal data when you use our App, as well as the choices you have associated with that data.</p>
+
+          <h2 id="section-1">1. Data Collection and Use</h2>
+          <p>NetRadar is designed with a local-first philosophy, meaning your core tracking data resides primarily on your local device. However, to provide cloud backup, multi-device synchronization, team sharing, and subscription management features, we utilize secure third-party cloud services.</p>
+
+          <h3>A. Account &amp; Authentication Data (Firebase Authentication)</h3>
+          <p>To allow cloud backup, cross-device synchronization, team invite sharing, and subscription entitlement linking across devices, you may choose to create an account or sign in.</p>
+          <ul>
+            <li><strong>Email Address &amp; Password:</strong> When creating an account, we collect your email address and password. Passwords are strictly hashed and managed securely by Google Firebase Authentication; we never view or store plaintext passwords.</li>
+            <li><strong>Firebase User ID (UID):</strong> Each account is assigned a unique system-generated identifier (UID). If you use the App in Guest Mode without creating an email account, an Anonymous UID is assigned to maintain your local-to-cloud session state without gathering contact details.</li>
+            <li><strong>Use of Authentication Data:</strong> Used exclusively to manage user sessions, authenticate access to cloud-synced teams, restore account data, verify purchase entitlements, and enable permanent account deletion upon request.</li>
+          </ul>
+
+          <h3>B. Cloud-Synced Game &amp; Roster Data (Firebase Cloud Firestore)</h3>
+          <p>When signed in, or when sharing live game feeds and invite links, the following data is backed up and synchronized via Firebase Cloud Firestore:</p>
+          <ul>
+            <li><strong>Roster &amp; Player Information:</strong> Player names, jersey numbers, and positions.</li>
+            <li><strong>Game &amp; Event Statistics:</strong> Opponent names, game dates, final scores, shot locations (rink and net coordinates), shot outcomes, periods, penalties, and play-by-play events.</li>
+            <li><strong>Team &amp; Collaboration Records:</strong> Team names, team invite codes, role assignments (e.g., manager/contributor vs. fan/spectator), and live spectator session state.</li>
+            <li><strong>Use of Cloud Data:</strong> Used solely to sync data across your devices, enable team collaboration among authorized coaches/parents, and stream live game scores to invited spectators.</li>
+          </ul>
+
+          <h3>C. Purchases and Subscriptions (RevenueCat &amp; In-App Purchases)</h3>
+          <ul>
+            <li><strong>Service Providers:</strong> We integrate RevenueCat with Google Play Billing and the Apple App Store to process in-app purchases and manage subscription tiers (e.g., Goalie Tier, Team Tier, or Pro Early Access).</li>
+            <li><strong>Data Collected:</strong> RevenueCat collects and links your unique App User ID (UID), email address (if signed in), transaction receipt identifiers, active entitlement status, and subscription tier.</li>
+            <li><strong>Financial Data Security:</strong> NetRadar and RevenueCat do not collect, process, or store your credit card number, bank details, or payment credentials. All financial transactions are processed securely directly by Google Play or the Apple App Store.</li>
+          </ul>
+
+          <h3>D. Media, Exported Files, and Player Photos</h3>
+          <ul>
+            <li><strong>Use:</strong> The App allows you to export and save game report cards, shot heatmaps, game summaries, and player graphics to your device storage in a dedicated NetRadar_MHT folder.</li>
+            <li><strong>Data:</strong> Saved images and exported files remain stored locally on your device unless explicitly shared by you through third-party apps (e.g., email or messaging apps).</li>
+          </ul>
+
+          <h2 id="section-2">2. App Permissions</h2>
+          <p>To deliver core features, NetRadar requests the following device permissions:</p>
+          <ul>
+            <li><strong>Storage / Media Access Permission</strong> (WRITE_EXTERNAL_STORAGE on Android 9 / API level 28 and earlier; system media pickers/MediaStore on modern OS versions): Used to save game report cards, heatmaps, and summary charts directly to your device's photo gallery/storage.</li>
+            <li><strong>Internet &amp; Network Access</strong> (INTERNET / ACCESS_NETWORK_STATE): Used to connect to Firebase for authentication and cloud sync, communicate with RevenueCat for subscription validation, and stream live spectator feeds.</li>
+          </ul>
+
+          <h2 id="section-3">3. Data Storage, Retention, and Account Control</h2>
+
+          <h3>Local Data Storage</h3>
+          <p>All local game statistics, player profiles, and tracking history created on your device are stored in a local SQLite database. Uninstalling the App or clearing app storage in your device settings removes this local data unless backed up by your device's standard operating system backup tools.</p>
+
+          <h3>Account &amp; Cloud Data Deletion</h3>
+          <p>We give you full control over your personal and cloud-synced data. You can delete your account at any time directly within the App:</p>
+          <ol>
+            <li>Open the App and navigate to <strong>Setup &amp; Sync &rarr; Account &amp; Sync</strong>.</li>
+            <li>Tap <strong>Delete Account</strong> and confirm your decision.</li>
+          </ol>
+
+          <p><strong>What happens upon Account Deletion:</strong></p>
+          <ul>
+            <li>All your online data stored in Firebase Firestore—including cloud-synced teams, goalies, rosters, game logs, shared invite links, and live spectator feeds—is permanently deleted.</li>
+            <li>Your Firebase Authentication user account and User ID (UID) are permanently purged from Firebase servers.</li>
+            <li>Your RevenueCat subscriber session is logged out.</li>
+            <li>Local data on your physical device remains intact in offline guest mode unless you choose to uninstall the App.</li>
+          </ul>
+
+          <h2 id="section-4">4. Third-Party Service Providers</h2>
+          <p>We utilize trusted third-party service providers to power cloud features, authentication, and in-app subscriptions. These third parties process data on our behalf in compliance with their respective privacy policies:</p>
+          <ul>
+            <li>
+              <strong>Google Firebase Services (Google LLC)</strong>
+              <ul>
+                <li>Services Used: Firebase Authentication and Firebase Cloud Firestore.</li>
+                <li>Data Processed: User Email, Password credentials, User IDs (UIDs), IP address, and cloud-synced team/game data.</li>
+                <li>Privacy Policy: <a href="https://policies.google.com/privacy?hl=en-US" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+              </ul>
+            </li>
+            <li>
+              <strong>RevenueCat Inc.</strong>
+              <ul>
+                <li>Services Used: In-app subscription infrastructure, entitlement management, and receipt validation.</li>
+                <li>Data Processed: User ID (UID), Email address, transaction receipts, and active subscription status.</li>
+                <li>Privacy Policy: <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a></li>
+              </ul>
+            </li>
+            <li>
+              <strong>Google Play Services / Apple App Store</strong>
+              <ul>
+                <li>Services Used: App distribution, app updates, and secure payment processing.</li>
+                <li>Privacy Policy: <a href="https://policies.google.com/privacy?hl=en-US" target="_blank" rel="noopener noreferrer">Google Play Services Privacy Policy</a></li>
+              </ul>
+            </li>
+          </ul>
+
+          <h2 id="section-5">5. Security</h2>
+          <p>We value your trust in providing us with your data and implement industry-standard technical and organizational security measures:</p>
+          <ul>
+            <li>All data transmitted between the App, Firebase, and RevenueCat is encrypted in transit using Transport Layer Security (TLS/HTTPS).</li>
+            <li>Passwords are securely hashed and salted by Firebase Authentication. NetRadar never has access to your raw password.</li>
+            <li>While we strive to use commercially acceptable means to protect your information, no method of transmission over the internet or electronic storage is 100% secure.</li>
+          </ul>
+
+          <h2 id="section-6">6. Children's Privacy</h2>
+          <p>NetRadar is a youth sports performance tracking application used primarily by parents, coaches, and team managers. The App does not directly target or knowingly collect personally identifiable contact information from children under the age of 13. Any player names or jersey numbers entered into rosters are managed under the direction of adult users (parents, guardians, or coaches). If you believe a child under 13 has provided personal information to us directly without parental consent, please contact us or use the in-app Account Deletion feature, and we will promptly remove such information from our records.</p>
+
+          <h2 id="section-7">7. Changes to This Privacy Policy</h2>
+          <p>We may update our Privacy Policy from time to time to reflect changes in our app features or legal requirements. We will notify you of any updates by revising the "Last Updated" date at the top of this policy and publishing the updated policy within the App. You are advised to review this page periodically for any changes.</p>
+
+          <h2 id="section-8">8. Contact Us</h2>
+          <p>If you have any questions, concerns, or suggestions regarding this Privacy Policy, please contact us at:</p>
+          <ul>
+            <li><strong>NetRadar Support</strong></li>
+            <li>Email: <a href="mailto:netradar.support@gmail.com">netradar.support@gmail.com</a></li>
+          </ul>
+
+          <h2 id="section-9">9. How to Delete Your Account and Data</h2>
+          <p>We provide simple and transparent ways for users to delete their account and associated data at any time:</p>
+
+          <h3>Option 1: Delete Directly Within the App (Instant Self-Service)</h3>
+          <ol>
+            <li>Open the NetRadar app on your device.</li>
+            <li>Go to <strong>Setup &amp; Sync &rarr; Account &amp; Sync</strong>.</li>
+            <li>Select <strong>Delete Account</strong> and confirm your choice.</li>
+            <li>Your Firebase Authentication account, login credentials, and all cloud-synced records (teams, goalies, rosters, game logs, and shared feeds) will be immediately and permanently deleted.</li>
+          </ol>
+
+          <h3>Option 2: Request Deletion via Email (For Users Without App Access)</h3>
+          <p>If you no longer have access to the app or have uninstalled it:</p>
+          <ol>
+            <li>Send an email to <a href="mailto:netradar.support@gmail.com?subject=Account%20and%20Data%20Deletion%20Request">netradar.support@gmail.com</a> from the email address registered with your NetRadar account.</li>
+            <li>Set the subject line to: <strong>Account and Data Deletion Request</strong>.</li>
+            <li>State your request clearly in the body of the email.</li>
+            <li>Upon verifying your request, we will permanently purge your account credentials and cloud-synced data from our servers within 30 days and send you a confirmation.</li>
+          </ol>
+
+          <h3>Summary of What Data Is Deleted:</h3>
+          <ul>
+            <li><strong>Authentication Data:</strong> Your email address, password hash, and Firebase User ID (UID) are erased.</li>
+            <li><strong>Cloud Data:</strong> All Firestore records for your synced teams, rosters, game statistics, and live sessions are permanently erased.</li>
+            <li><strong>Subscriptions:</strong> Your RevenueCat subscriber user profile link is removed.</li>
+            <li><strong>Local Data:</strong> Any local database files on your phone can be cleared by uninstalling the app or selecting <strong>Clear Storage</strong> in your device settings.</li>
+          </ul>
+
+          <div class="support-callout">
+            <strong>Questions?</strong> Contact NetRadar Support anytime at <a href="mailto:netradar.support@gmail.com">netradar.support@gmail.com</a>.
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.jpg" alt="NetRadar icon">
+        <span>&copy; 2026 NetRadar Hockey Tracker</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:netradar.support@gmail.com">Support</a>
+      </div>
+
+      <div class="footer-actions">
+        <a class="store-btn compact" href="https://apps.apple.com/us/app/netradar-hockey-tracker/id6829485675" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
+          </svg>
+          <span class="store-btn-copy">
+            <span class="store-btn-small">Download on</span>
+            <span class="store-btn-big">App Store</span>
+          </span>
+        </a>
+
+        <a class="store-btn compact" href="https://play.google.com/store/apps/details?id=com.netradar.minorhockeytracker" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#00D2FF" d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1z"/>
+            <path fill="#00F076" d="M16 15.6l-3.1-3.1v-.2L16 9.2l.1.1 3.6 2c1 .6 1 1.6 0 2.2l-3.6 2-.1.1z"/>
+            <path fill="#FFD500" d="M16.1 15.5L12.9 12.3 3.6 21.6c.3.4.9.4 1.6 0l10.9-6.1z"/>
+            <path fill="#FF3A44" d="M16.1 9.3L5.2 3.2c-.7-.4-1.3-.3-1.6 0l9.3 9.3 3.2-3.2z"/>
+          </svg>
+          <span class="store-btn-copy">
+            <span class="store-btn-small">GET IT ON</span>
+            <span class="store-btn-big">Google Play</span>
+          </span>
+        </a>
+
+        <a class="social-icon-btn" href="https://www.youtube.com/channel/UCMGcQJ_bk1pHgdqPm8jPSqg" target="_blank" rel="noopener noreferrer" aria-label="NetRadar Hockey Tracker on YouTube" title="YouTube Channel">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
