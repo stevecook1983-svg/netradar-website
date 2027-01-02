@@ -1023,3 +1023,108 @@ a {
     border-radius: 14px;
   }
 }
+
+/* ---------- Featured Landscape Screenshot & Video Button ---------- */
+
+.landscape-showcase {
+  max-width: 780px;
+  margin: 44px auto 0;
+  text-align: center;
+}
+
+.landscape-card {
+  margin: 0;
+}
+
+.landscape-link {
+  display: block;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.landscape-link:hover {
+  transform: translateY(-4px);
+}
+
+.landscape-frame {
+  background: #060d16;
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-lg);
+  padding: 10px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.landscape-link:hover .landscape-frame {
+  border-color: rgba(34, 211, 238, 0.55);
+}
+
+.landscape-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+}
+
+.landscape-card figcaption {
+  margin-top: 16px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+.watch-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 12px 26px;
+  border-radius: 999px;
+  background: rgba(34, 211, 238, 0.12);
+  border: 1.5px solid var(--cyan);
+  color: var(--text-light);
+  font-size: 0.96rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease, transform 0.16s ease;
+}
+
+.watch-btn svg {
+  width: 22px;
+  height: 22px;
+  color: #ff4d4d;
+  flex-shrink: 0;
+  transition: color 0.18s ease;
+}
+
+.watch-btn:hover {
+  background: var(--cyan);
+  color: var(--bg-deep);
+  box-shadow: 0 0 22px var(--cyan-glow);
+  transform: translateY(-2px);
+}
+
+.watch-btn:hover svg {
+  color: var(--bg-deep);
+}
+
+@media (max-width: 440px) {
+  .landscape-showcase {
+    margin-top: 32px;
+  }
+
+  .landscape-frame {
+    padding: 6px;
+    border-radius: var(--radius-md);
+  }
+
+  .landscape-frame img {
+    border-radius: 10px;
+  }
+
+  .watch-btn {
+    width: 100%;
+  }
+}
